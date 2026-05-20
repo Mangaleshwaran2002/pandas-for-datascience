@@ -1,0 +1,511 @@
+order_id,customer_id,order_date,category,product,region,segment,quantity,unit_price,revenue,status
+ORD-1000,CUST-137,2025-04-03,Electronics,Laptop,West,Corporate,5,955.0,4775.0,Shipped
+ORD-1001,CUST-092,2025-08-04,Furniture,Bed Frame,South,Home Office,3,636.59,1909.77,Cancelled
+ORD-1002,CUST-124,2024-10-22,Furniture,Sofa,North,Consumer,4,762.4,3049.6,Shipped
+ORD-1003,CUST-061,2023-04-09,Home Appliances,Coffee Maker,North,Consumer,5,139.6,698.0,Delivered
+ORD-1004,CUST-048,2024-08-10,Electronics,Keyboard,North,Corporate,1,96.84,96.84,Delivered
+ORD-1005,CUST-136,2023-10-09,Electronics,Headphones,West,Corporate,4,207.98,831.92,Delivered
+ORD-1006,CUST-058,2024-02-07,Electronics,Laptop,West,Home Office,1,982.66,982.66,Delivered
+ORD-1007,CUST-101,2024-11-30,Furniture,Desk,East,Corporate,2,302.08,604.16,Delivered
+ORD-1008,CUST-112,2023-07-18,Home Appliances,Coffee Maker,West,Corporate,4,116.78,467.12,Delivered
+ORD-1009,CUST-062,2023-11-23,Furniture,Office Chair,North,Consumer,1,199.49,199.49,Delivered
+ORD-1010,CUST-039,2023-06-03,Electronics,Smartphone,North,Corporate,3,767.12,2301.36,Delivered
+ORD-1011,CUST-058,2024-07-05,Furniture,Office Chair,West,Corporate,3,184.34,553.02,Delivered
+ORD-1012,CUST-099,2024-02-09,Furniture,Desk,South,Consumer,2,291.88,583.76,Delivered
+ORD-1013,CUST-044,2024-04-06,Electronics,Headphones,West,Consumer,4,212.62,850.48,Cancelled
+ORD-1014,CUST-029,2023-05-12,Electronics,Keyboard,West,Home Office,five,,,Delivered
+ORD-1015,CUST-059,2025-03-01,Electronics,Laptop,North,Corporate,4,981.98,3927.92,Returned
+ORD-1016,CUST-071,2025-05-23,Electronics,Laptop,East,Consumer,2,901.83,1803.66,Cancelled
+ORD-1017,CUST-092,2023-03-25,Home Appliances,Mixer Grinder, SOUTH ,Home Office,4,105.2,420.8,Delivered
+ORD-1018,CUST-009,2025-01-23,Home Appliances,Coffee Maker,East,Home Office,3,141.81,425.43,Shipped
+ORD-1019,CUST-127,2024-09-19,Electronics,Keyboard,North,Corporate,1,90.52,90.52,Delivered
+ORD-1020,CUST-134,2023-08-09,Home Appliances,Coffee Maker,West,Corporate,3,140.47,421.41,Delivered
+ORD-1021,CUST-145,2024-07-06,Electronics,Smartphone,north,Home Office,3,681.92,2045.76,Delivered
+ORD-1022,CUST-144,2023-04-22,Electronics,Keyboard,,Consumer,1,88.12,88.12,Delivered
+ORD-1023,CUST-131,2024-09-06,Electronics,Laptop,North,Home Office,3,1089.72,3269.16,Delivered
+ORD-1024,CUST-021,2025-07-12,Home Appliances,Coffee Maker,West,Corporate,2,121.45,242.9,Delivered
+ORD-1025,CUST-064,2024-04-19,Furniture,Office Chair,West,Consumer,1,195.49,195.49,Shipped
+ORD-1026,CUST-090,2025-04-15,Electronics,Smartphone,West,Consumer,3,679.17,2037.51,Shipped
+ORD-1027,CUST-036,2023-09-28,Home Appliances,Vacuum Cleaner,West,Home Office,5,248.91,1244.55,Delivered
+ORD-1028,CUST-062,2024-02-25,Home Appliances,Microwave,East,Corporate,3,300.21,900.63,Shipped
+ORD-1029,CUST-076,2024-12-07,Electronics,Monitor,East,Home Office,2,371.08,742.16,Delivered
+ORD-1030,CUST-013,2023-02-09,Home Appliances,Mixer Grinder,South,Home Office,4,100.21,400.84,Delivered
+ORD-1031,CUST-011,2023-07-08,Electronics,Headphones,West,Home Office,3,195.16,585.48,Cancelled
+ORD-1032,CUST-054,2025-09-20,Electronics,Keyboard,East,Consumer,4,91.14,364.56,Delivered
+ORD-1033,CUST-016,2024-06-19,Furniture,Desk,North,Consumer,5,317.24,1586.2,Delivered
+ORD-1034,CUST-008,2025-10-24,Furniture,Sofa,West,Corporate,3,875.78,2627.34,Delivered
+ORD-1035,CUST-104,2023-10-17,Furniture,Desk,north,Corporate,1,304.38,304.38,Delivered
+ORD-1036,CUST-059,2024-03-08,Electronics,Headphones,South,Home Office,4,182.72,730.88,Returned
+ORD-1037,CUST-057,2024-04-15,Electronics,Smartphone,South,Home Office,5,677.79,3388.95,Delivered
+ORD-1038,CUST-040,2024-09-19,Home Appliances,Air Fryer,North,Home Office,1,157.45,157.45,Returned
+ORD-1039,CUST-130,2023-10-06,Home Appliances,Mixer Grinder,East,Corporate,1,95.0,95.0,Delivered
+ORD-1040,CUST-094,2025-05-26,Electronics,Smartphone,North,Consumer,1,749.66,749.66,Delivered
+ORD-1041,CUST-138,2024-08-03,Home Appliances,Coffee Maker,West,Consumer,1,136.65,136.65,Delivered
+ORD-1042,CUST-044,2025-05-12,Electronics,Smartphone,South,Home Office,3,758.64,2275.92,Shipped
+ORD-1043,CUST-139,2023-09-11,Furniture,Desk,North,Home Office,five,315.08,945.24,Delivered
+ORD-1044,CUST-080,2023-06-30,Electronics,Monitor,North,Home Office,3,346.15,1038.45,Cancelled
+ORD-1045,CUST-081,2024-11-11,Home Appliances,Vacuum Cleaner,East,Home Office,five,255.02,1275.1,Cancelled
+ORD-1046,CUST-002,2025-04-04,Electronics,Smartphone,East,Corporate,5,675.06,3375.3,Delivered
+ORD-1047,CUST-140,2024-11-30,Home Appliances,Microwave,South,Consumer,5,303.76,1518.8,Returned
+ORD-1048,CUST-115,2024-07-19,Home Appliances,Microwave,North,Home Office,2,273.64,547.28,Cancelled
+ORD-1049,CUST-090,2024-11-10,Electronics,Laptop,North,Corporate,5,991.03,4955.15,Shipped
+ORD-1050,,2024-01-26,Furniture,Bookshelf,East,Home Office,3,147.51,442.53,Delivered
+ORD-1051,CUST-146,2023-07-31,Furniture,Sofa,North,Home Office,3,748.16,2244.48,Delivered
+ORD-1052,CUST-062,2024-01-19,Furniture,Office Chair,North,Consumer,2,204.0,408.0,Delivered
+ORD-1053,CUST-113,2023-12-08,Furniture,Bookshelf,North,Home Office,2,159.48,318.96,Delivered
+ORD-1054,CUST-128,2025-04-23,Home Appliances,Vacuum Cleaner,East,Consumer,5,254.08,1270.4,Delivered
+ORD-1055,CUST-062,2025-11-27,Furniture,Bookshelf,South,Consumer,4,144.4,577.6,Shipped
+ORD-1056,CUST-038,2024-02-24,Electronics,Keyboard,West,Consumer,2,86.24,172.48,Delivered
+ORD-1057,CUST-061,2025-01-20,Electronics,Smartphone,South,Corporate,1,653.85,653.85,Delivered
+ORD-1058,CUST-129,2023-11-02,Electronics,Keyboard,West,Corporate,3,89.87,269.61,Returned
+ORD-1059,CUST-149,2024-12-02,Electronics,Keyboard,North,Consumer,1,88.3,88.3,Cancelled
+ORD-1060,CUST-122,2025-05-18,Electronics,Smartphone,South,Home Office,3,754.11,2262.33,Delivered
+ORD-1061,CUST-110,2024-06-20,Electronics,Laptop,West,Consumer,3,999.68,2999.04,Cancelled
+ORD-1062,CUST-013,2023-07-25,Furniture,Bed Frame,East,Home Office,2,577.63,1155.26,Delivered
+ORD-1063,CUST-100,2024-05-10,Electronics,Smartphone,East,Consumer,2,740.86,1481.72,Delivered
+ORD-1064,CUST-135,2025-12-06,Electronics,Laptop,South,Home Office,1,1036.52,1036.52,Shipped
+ORD-1065,CUST-022,2024-05-18,Home Appliances,Microwave,South,Corporate,3,324.17,972.51,Delivered
+ORD-1066,CUST-074,2025-11-11,Electronics,Keyboard,North,Home Office,1,80.15,80.15,Delivered
+ORD-1067,CUST-132,2023-08-01,Furniture,Sofa,South,Consumer,4,847.93,3391.72,Delivered
+ORD-1068,CUST-023,2023-11-06,Electronics,Laptop,North,Corporate,1,1018.44,1018.44,Delivered
+ORD-1069,CUST-119,2024-10-22,Furniture,Sofa,North,Home Office,5,752.55,3762.75,Delivered
+ORD-1070,CUST-070,2025-01-22,Furniture,Desk,East,Home Office,1,314.55,314.55,Delivered
+ORD-1071,CUST-084,2023-09-29,Electronics,Smartphone,East,Home Office,5,733.6,3668.0,Shipped
+ORD-1072,CUST-101,2025-07-26,Electronics,Headphones,West,Home Office,5,189.15,945.75,Shipped
+ORD-1073,CUST-084,2023-02-01,Furniture,Bookshelf,East,Home Office,5,171.57,857.85,Delivered
+ORD-1074,CUST-028,2024-03-18,Furniture,Bookshelf,East,Corporate,4,160.02,640.08,Delivered
+ORD-1075,CUST-136,2023-06-11,Furniture,Bed Frame,South,Corporate,1,642.99,642.99,Delivered
+ORD-1076,CUST-001,2025-02-05,Furniture,Bookshelf,East,Corporate,1,155.73,155.73,Delivered
+ORD-1077,CUST-063,2023-09-11,Electronics,Laptop,West,Corporate,4,1046.43,4185.72,Shipped
+ORD-1078,CUST-022,2024-06-04,Electronics,Monitor,South,Consumer,3,315.5,946.5,Delivered
+ORD-1079,CUST-070,2025-09-03,Electronics,,West,Corporate,2,1067.07,2134.14,Delivered
+ORD-1080,CUST-125,2023-01-10,Furniture,Desk,East,Home Office,1,301.11,301.11,Shipped
+ORD-1081,CUST-149,2024-12-26,Home Appliances,Air Fryer,West,Home Office,2,160.64,321.28,Shipped
+ORD-1082,CUST-096,2024-05-19,Electronics,Monitor,South,Corporate,4,347.18,1388.72,Shipped
+ORD-1083,CUST-079,2025-02-23,Electronics,Smartphone,North,Home Office,3,739.43,2218.29,Delivered
+ORD-1084,CUST-005,2024-03-11,Electronics,Keyboard,West,Corporate,3,88.64,265.92,Delivered
+ORD-1085,CUST-060,2023-06-02,Electronics,Monitor,,Home Office,3,351.59,1054.77,Delivered
+ORD-1086,CUST-120,2025-07-05,Furniture,Desk,South,Consumer,4,0.0,1209.8,Delivered
+ORD-1087,CUST-046,2025-05-18,Home Appliances,Air Fryer,South,Consumer,5,150.92,754.6,Shipped
+ORD-1088,CUST-134,2025-01-22,Furniture,Desk,West,Corporate,5,286.07,1430.35,Cancelled
+ORD-1089,CUST-056,2024-07-16,Home Appliances,Mixer Grinder,East,Corporate,2,101.89,203.78,Shipped
+ORD-1090,CUST-110,2024-05-03,Electronics,Smartphone,West,Corporate,5,663.26,3316.3,Shipped
+ORD-1091,CUST-104,2025-06-13,Furniture,Bookshelf,South,Home Office,5,174.47,872.35,Delivered
+ORD-1092,CUST-077,2023-04-14,Furniture,Bed Frame,North,Corporate,3,650.96,1952.88,Shipped
+ORD-1093,CUST-146,2025-10-21,Home Appliances,Coffee Maker,North,Consumer,3,118.73,356.19,Delivered
+ORD-1094,CUST-002,2025-10-03,Furniture,Sofa,East,Home Office,2,855.06,1710.12,Delivered
+ORD-1095,CUST-008,2024-02-11,Home Appliances,Air Fryer, SOUTH ,Corporate,1,136.49,136.49,Delivered
+ORD-1096,CUST-075,2023-06-16,Home Appliances,Microwave,,Home Office,2,270.19,540.38,Delivered
+ORD-1097,CUST-125,2024-05-23,Home Appliances,Coffee Maker,West,Home Office,2,141.45,282.9,Delivered
+ORD-1098,CUST-038,2023-11-09,Electronics,Smartphone,South,Corporate,4,709.62,2838.48,Returned
+ORD-1099,CUST-027,2025-02-01,Electronics,Headphones,North,Home Office,4,213.55,854.2,Delivered
+ORD-1100,CUST-020,2024-11-11,Electronics,Laptop,East,Consumer,2,997.15,1994.3,Delivered
+ORD-1101,CUST-140,2024-04-21,Home Appliances,Microwave,,Consumer,2,318.19,636.38,Delivered
+ORD-1102,CUST-043,2023-03-14,Electronics,Smartphone,East,Home Office,2,706.94,1413.88,Shipped
+ORD-1103,CUST-031,2024-08-04,Home Appliances,Vacuum Cleaner,South,Corporate,5,238.04,1190.2,delivered
+ORD-1104,CUST-091,2023-09-19,Furniture,Sofa,North,Home Office,4,751.87,3007.48,Shipped
+ORD-1105,CUST-061,2023-09-02,Electronics,Smartphone,East,Consumer,2,674.35,1348.7,Delivered
+ORD-1106,CUST-109,2024-07-14,Home Appliances,Microwave,East,Home Office,3,281.03,843.09,Shipped
+ORD-1107,CUST-091,2023-06-24,Furniture,Sofa,South,Home Office,3,757.84,2273.52,Delivered
+ORD-1108,CUST-095,2023-04-19,Electronics,Laptop,East,Consumer,5,1021.1,5105.5,Cancelled
+ORD-1109,CUST-143,2023-07-02,Electronics,Keyboard,South,Home Office,5,89.11,445.55,Shipped
+ORD-1110,CUST-144,2023-07-11,Electronics,Monitor,South,Home Office,1,336.48,336.48,Delivered
+ORD-1111,CUST-013,2023-03-06,Electronics,Headphones,South,Corporate,1,181.16,181.16,Delivered
+ORD-1112,CUST-113,2025-08-20,Furniture,Desk,South,Corporate,1,296.27,296.27,Delivered
+ORD-1113,CUST-035,2025-05-13,Furniture,Bed Frame,North,Consumer,5,546.69,2733.45,Delivered
+ORD-1114,CUST-149,2024-01-04,Home Appliances,Mixer Grinder,South,Consumer,5,93.09,465.45,Delivered
+ORD-1115,CUST-048,2025-04-30,Furniture,Desk,West,Consumer,5,274.35,1371.75,Shipped
+ORD-1116,CUST-035,2023-02-12,Furniture,Bed Frame,East,Corporate,3,,,Delivered
+ORD-1117,CUST-086,2024-05-02,Electronics,Laptop,West,Consumer,5,1018.11,5090.55,Delivered
+ORD-1118,CUST-114,2023-03-19,Furniture,Bookshelf,North,Consumer,3,154.19,462.57,Delivered
+ORD-1119,CUST-100,2025-04-05,Home Appliances,Air Fryer,West,Consumer,1,159.45,159.45,Delivered
+ORD-1120,CUST-099,2024-11-04,Furniture,Sofa,East,Corporate,1,873.31,873.31,Cancelled
+ORD-1121,CUST-003,2024-12-01,Furniture,Bed Frame,West,Home Office,1,626.66,626.66,Delivered
+ORD-1122,CUST-085,2025-01-28,Electronics,Laptop,North,Consumer,2,940.06,1880.12,delivered
+ORD-1123,CUST-125,2024-12-28,Electronics,Headphones,South,Home Office,2,181.75,363.5,Cancelled
+ORD-1124,CUST-138,2025-07-13,Electronics,Monitor,West,Consumer,4,372.86,1491.44,Shipped
+ORD-1125,CUST-083,2025-06-20,Home Appliances,Microwave,North,Home Office,4,316.66,1266.64,Cancelled
+ORD-1126,CUST-025,2025-06-07,Furniture,Sofa,north,Corporate,4,745.25,2981.0,Delivered
+ORD-1127,CUST-068,2025-09-19,Furniture,Bed Frame,East,Corporate,2,561.43,1122.86,Returned
+ORD-1128,CUST-061,2023-12-05,Electronics,Headphones,East,Consumer,2,205.57,411.14,Delivered
+ORD-1129,CUST-029,2023-07-12,Home Appliances,Vacuum Cleaner,West,Home Office,4,269.31,1077.24,Delivered
+ORD-1130,CUST-127,2023-10-10,Home Appliances,Air Fryer,South,Corporate,4,160.24,640.96,Shipped
+ORD-1131,CUST-019,2024-01-25,Electronics,Laptop,North,Consumer,5,1035.56,5177.8,Returned
+ORD-1132,CUST-074,2025-09-26,Electronics,,West,Consumer,4,203.94,815.76,Cancelled
+ORD-1133,CUST-061,2024-06-08,Electronics,Laptop,North,Corporate,5,,,Delivered
+ORD-1134,CUST-020,2024-10-20,Furniture,Office Chair,North,Corporate,3,178.88,536.64,Delivered
+ORD-1135,CUST-048,2024-12-16,Electronics,Laptop,South,Consumer,2,977.32,1954.64,Returned
+ORD-1136,CUST-087,2025-06-09,Home Appliances,Vacuum Cleaner,South,Home Office,4,251.17,1004.68,Delivered
+ORD-1137,CUST-139,2024-03-27,Furniture,Bookshelf,West,Home Office,2,160.36,320.72,Shipped
+ORD-1138,CUST-110,2024-03-03,Electronics,Headphones,South,Home Office,2,204.08,408.16,Cancelled
+ORD-1139,CUST-028,2025-11-11,Furniture,Desk,South,Consumer,2,,,Delivered
+ORD-1140,CUST-059,2025-06-01,Furniture,Bed Frame,West,Corporate,3,598.45,1795.35,Delivered
+ORD-1141,CUST-133,2023-11-09,Electronics,Headphones,South,Consumer,1,0.0,210.49,Delivered
+ORD-1142,CUST-051,2025-04-19,Home Appliances,Air Fryer,East,Corporate,4,143.39,573.56,Delivered
+ORD-1143,CUST-149,2024-06-02,Electronics,Keyboard,North,Home Office,1,93.96,93.96,Cancelled
+ORD-1144,CUST-012,2024-01-10,Electronics,Laptop,North,Home Office,1,905.8,905.8,Delivered
+ORD-1145,CUST-050,2024-03-26,Electronics,Smartphone,North,Corporate,1,735.69,735.69,Cancelled
+ORD-1146,CUST-132,2025-10-11,Home Appliances,Microwave,North,Corporate,2,314.23,628.46,Delivered
+ORD-1147,CUST-113,2024-08-17,Home Appliances,Coffee Maker, SOUTH ,Consumer,5,118.95,594.75,Returned
+ORD-1148,CUST-014,2024-05-14,Electronics,Monitor,North,Home Office,2,346.0,692.0,delivered
+ORD-1149,CUST-032,2024-04-08,Electronics,Monitor,North,Consumer,2,341.83,683.66,Delivered
+ORD-1150,CUST-139,2023-04-23,Furniture,Bed Frame,North,Consumer,1,603.78,603.78,delivered
+ORD-1151,CUST-146,2025-11-01,Electronics,Keyboard,North,Consumer,2,84.18,168.36,Shipped
+ORD-1152,CUST-055,2023-11-27,Electronics,Monitor,East,Home Office,1,367.98,367.98,Shipped
+ORD-1153,CUST-120,2023-05-20,Home Appliances,Microwave,,Consumer,5,307.44,1537.2,Cancelled
+ORD-1154,CUST-075,2025-06-20,Furniture,Bookshelf,East,Consumer,4,161.08,644.32,Delivered
+ORD-1155,CUST-021,2024-05-31,Electronics,Smartphone,West,Consumer,1,664.3,664.3,Delivered
+ORD-1156,,2024-07-22,Home Appliances,Coffee Maker,South,Consumer,5,137.43,687.15,Delivered
+ORD-1157,CUST-087,2025-04-25,Furniture,Desk,North,Consumer,4,289.58,1158.32,Delivered
+ORD-1158,CUST-059,2025-12-28,Electronics,Smartphone,South,Consumer,3,761.53,2284.59,Delivered
+ORD-1159,CUST-089,2023-04-28,Furniture,Sofa,South,Home Office,1,864.81,864.81,Returned
+ORD-1160,CUST-150,2025-06-06,Electronics,Smartphone,West,Consumer,1,714.58,714.58,Returned
+ORD-1161,CUST-083,2025-12-18,Home Appliances,Mixer Grinder,South,Corporate,3,100.84,302.52,Returned
+ORD-1162,CUST-065,2025-11-22,Home Appliances,Mixer Grinder,East,Consumer,3,100.29,300.87,Shipped
+ORD-1163,CUST-064,2023-02-19,Home Appliances,Mixer Grinder, SOUTH ,Consumer,1,104.74,104.74,Delivered
+ORD-1164,CUST-071,2023-01-19,Electronics,Keyboard,South,Home Office,3,92.69,278.07,Delivered
+ORD-1165,CUST-004,2024-12-26,Furniture,Desk,South,Home Office,2,315.22,630.44,Delivered
+ORD-1166,CUST-143,2023-07-16,Electronics,Smartphone,North,Corporate,4,638.74,2554.96,Cancelled
+ORD-1167,CUST-104,2024-07-12,Electronics,Headphones,,Corporate,4,208.41,833.64,Delivered
+ORD-1168,CUST-150,2024-03-27,Electronics,Laptop,East,Home Office,4,1084.03,4336.12,Delivered
+ORD-1169,CUST-093,2023-10-16,Home Appliances,Air Fryer,East,Home Office,2,137.47,274.94,Delivered
+ORD-1170,CUST-142,2024-01-26,Home Appliances,Coffee Maker,North,Consumer,3,120.37,361.11,Delivered
+ORD-1171,CUST-148,2023-08-03,Electronics,Monitor,East,Home Office,5,,,Cancelled
+ORD-1172,CUST-112,2023-08-03,Home Appliances,Air Fryer,north,Corporate,3,144.0,432.0,Shipped
+ORD-1173,CUST-119,2023-05-08,Electronics,Headphones,West,Consumer,1,202.63,202.63,Delivered
+ORD-1174,CUST-059,2025-01-29,Home Appliances,Coffee Maker,South,Corporate,4,125.89,503.56,Returned
+ORD-1175,CUST-043,2024-02-08,Electronics,Keyboard,South,Consumer,3,,,Shipped
+ORD-1176,CUST-012,2025-11-18,Home Appliances,Mixer Grinder,East,Home Office,5,,,Delivered
+ORD-1177,CUST-040,2023-12-04,Electronics,Smartphone,North,Corporate,1,675.72,675.72,Delivered
+ORD-1178,CUST-118,2025-04-10,Furniture,Sofa,North,Consumer,2,804.98,1609.96,Delivered
+ORD-1179,CUST-020,2024-12-14,Electronics,Headphones,East,Consumer,2,215.83,431.66,Delivered
+ORD-1180,CUST-131,2023-12-27,Electronics,Smartphone,North,Home Office,5,696.32,3481.6,Returned
+ORD-1181,CUST-090,2024-07-22,Electronics,Headphones,West,Home Office,1,197.1,197.1,Delivered
+ORD-1182,CUST-094,2023-08-06,Furniture,Bookshelf,South,Home Office,4,144.14,576.56,Cancelled
+ORD-1183,CUST-013,2023-07-21,Furniture,Bookshelf,East,Corporate,3,147.58,442.74,Delivered
+ORD-1184,CUST-066,2023-01-17,Electronics,Laptop,East,Consumer,1,998.67,998.67,Delivered
+ORD-1185,CUST-037,2023-11-18,Home Appliances,Coffee Maker,North,Home Office,2,139.7,279.4,Delivered
+ORD-1186,CUST-066,2024-06-01,Furniture,Office Chair,East,Corporate,5,199.6,998.0,delivered
+ORD-1187,CUST-036,2024-11-11,Home Appliances,Microwave,West,Corporate,5,306.91,1534.55,Delivered
+ORD-1188,CUST-026,2024-02-29,Home Appliances,Mixer Grinder,North,Corporate,3,,,Returned
+ORD-1189,CUST-075,2025-10-15,Electronics,Laptop,North,Home Office,5,934.67,4673.35,Delivered
+ORD-1190,CUST-108,2024-01-22,Electronics,Monitor,North,Home Office,5,346.14,1730.7,Shipped
+ORD-1191,CUST-043,2025-02-16,Furniture,Sofa,North,Consumer,1,785.36,785.36,Delivered
+ORD-1192,CUST-150,2023-04-08,Furniture,Sofa,West,Consumer,4,804.6,3218.4,Delivered
+ORD-1193,CUST-148,2023-07-27,Home Appliances,Air Fryer,North,Home Office,3,143.03,429.09,Delivered
+ORD-1194,CUST-008,2024-08-08,Electronics,Keyboard, SOUTH ,Corporate,1,87.17,87.17,Delivered
+ORD-1195,CUST-029,2023-06-15,Electronics,Headphones,West,Corporate,4,187.45,749.8,Delivered
+ORD-1196,CUST-040,2023-01-22,Furniture,Bookshelf,South,Corporate,1,154.21,154.21,Delivered
+ORD-1197,CUST-128,2023-06-03,Furniture,Bed Frame,South,Consumer,1,613.97,99999.0,Delivered
+ORD-1198,,2023-08-07,Furniture,Bed Frame,East,Corporate,five,595.65,2978.25,Delivered
+ORD-1199,CUST-116,2024-10-30,Furniture,Bookshelf,East,Consumer,4,145.19,580.76,Delivered
+ORD-1200,CUST-144,2023-08-18,Home Appliances,Microwave,West,Consumer,3,296.21,888.63,Delivered
+ORD-1201,CUST-062,2023-01-20,Electronics,Smartphone,South,Corporate,3,703.82,2111.46,Returned
+ORD-1202,CUST-007,2024-07-06,Electronics,Laptop,South,Corporate,4,979.17,3916.68,Shipped
+ORD-1203,CUST-045,2025-08-07,Furniture,Bookshelf,South,Home Office,5,148.04,740.2,Delivered
+ORD-1204,CUST-088,2023-05-28,Home Appliances,Air Fryer,South,Home Office,2,144.06,288.12,Delivered
+ORD-1205,CUST-073,2024-02-07,Electronics,Headphones,north,Corporate,-2,193.96,193.96,Returned
+ORD-1206,CUST-037,2024-08-18,Electronics,Smartphone,North,Consumer,5,754.56,3772.8,Shipped
+ORD-1207,CUST-119,2024-01-02,Home Appliances,Vacuum Cleaner,East,Consumer,4,244.45,977.8,Delivered
+ORD-1208,CUST-057,2025-03-12,Electronics,Monitor,North,Consumer,1,372.72,372.72,Cancelled
+ORD-1209,CUST-008,2025-07-06,Electronics,Keyboard,South,Consumer,3,87.36,262.08,Delivered
+ORD-1210,CUST-095,2023-03-14,Home Appliances,Air Fryer,West,Consumer,2,140.71,281.42,Delivered
+ORD-1211,CUST-117,2024-04-25,Home Appliances,Microwave,West,Home Office,3,299.33,897.99,Shipped
+ORD-1212,CUST-110,2024-07-13,Home Appliances,,South,Corporate,4,157.94,631.76,Delivered
+ORD-1213,CUST-020,2025-01-14,Electronics,Headphones,South,Home Office,1,214.42,214.42,Returned
+ORD-1214,CUST-124,2023-04-10,Furniture,Sofa,West,Consumer,4,757.16,3028.64,Shipped
+ORD-1215,CUST-053,2025-12-18,Electronics,Smartphone,North,Consumer,1,741.68,741.68,Delivered
+ORD-1216,CUST-119,2024-05-22,Electronics,Headphones, SOUTH ,Consumer,5,217.41,1087.05,Delivered
+ORD-1217,CUST-012,2023-09-15,Furniture,Sofa,South,Consumer,2,825.86,1651.72,Delivered
+ORD-1218,CUST-017,2024-02-17,Home Appliances,Coffee Maker,North,Corporate,5,126.58,632.9,Delivered
+ORD-1219,CUST-064,2025-12-24,Furniture,Desk,West,Consumer,5,269.88,1349.4,Shipped
+ORD-1220,CUST-042,2024-08-17,Home Appliances,Air Fryer,North,Corporate,4,140.3,561.2,Delivered
+ORD-1221,CUST-094,2023-09-23,Home Appliances,Microwave,South,Consumer,2,276.44,552.88,Delivered
+ORD-1222,CUST-147,2025-03-31,Electronics,Headphones,West,Corporate,1,202.31,202.31,Shipped
+ORD-1223,CUST-011,2024-10-23,Electronics,Monitor,North,Home Office,1,363.24,363.24,Delivered
+ORD-1224,CUST-098,2025-08-04,Electronics,Laptop,East,Consumer,3,1062.43,3187.29,Shipped
+ORD-1225,CUST-071,2024-07-13,Electronics,Monitor,West,Corporate,1,337.54,337.54,Delivered
+ORD-1226,CUST-108,2025-07-05,Furniture,Desk,West,Home Office,4,290.81,1163.24,Returned
+ORD-1227,CUST-058,2025-06-09,Electronics,Monitor,East,Consumer,5,372.08,1860.4,Delivered
+ORD-1228,CUST-034,2025-05-17,Furniture,Bed Frame,East,Consumer,5,588.15,2940.75,Delivered
+ORD-1229,CUST-020,2024-09-01,Home Appliances,Air Fryer,West,Consumer,5,147.1,735.5,Delivered
+ORD-1230,CUST-050,2024-02-18,Furniture,Sofa,East,Corporate,-2,754.18,1508.36,Delivered
+ORD-1231,CUST-102,2023-01-25,Home Appliances,Vacuum Cleaner,,Corporate,1,262.13,262.13,Shipped
+ORD-1232,CUST-138,2023-10-11,Home Appliances,Air Fryer,South,Home Office,4,159.98,639.92,Shipped
+ORD-1233,CUST-052,2025-05-30,Home Appliances,Microwave,South,Corporate,2,322.59,645.18,Shipped
+ORD-1234,CUST-015,2023-10-28,Electronics,Laptop,West,Corporate,3,995.96,2987.88,Delivered
+ORD-1235,CUST-084,2025-12-27,Furniture,Office Chair,East,Consumer,4,180.26,721.04,Delivered
+ORD-1236,CUST-131,2025-10-27,Electronics,Smartphone,East,Consumer,4,717.66,2870.64,Delivered
+ORD-1237,CUST-037,2025-03-27,Electronics,Laptop,,Consumer,4,926.94,3707.76,Delivered
+ORD-1238,CUST-126,2023-03-24,Home Appliances,Microwave,North,Consumer,5,294.32,1471.6,Cancelled
+ORD-1239,CUST-040,2023-02-15,Electronics,Smartphone,East,Consumer,4,702.59,2810.36,Delivered
+ORD-1240,CUST-072,2024-09-09,Furniture,Bed Frame,East,Consumer,1,621.91,621.91,Delivered
+ORD-1241,CUST-040,2025-07-16,Furniture,Bed Frame,East,Consumer,4,541.3,2165.2,Delivered
+ORD-1242,CUST-056,2023-09-19,Furniture,Desk,West,Home Office,-2,300.77,1503.85,Cancelled
+ORD-1243,,2023-06-25,Electronics,Smartphone,East,Home Office,4,709.7,2838.8,Shipped
+ORD-1244,CUST-139,2024-10-18,Electronics,Smartphone,North,Home Office,3,706.57,2119.71,Cancelled
+ORD-1245,CUST-110,2025-04-21,Furniture,Office Chair,West,Home Office,3,188.9,566.7,Delivered
+ORD-1246,CUST-136,2024-01-05,Home Appliances,Mixer Grinder,East,Consumer,5,93.19,465.95,Delivered
+ORD-1247,CUST-093,2023-02-23,Furniture,Desk,North,Home Office,1,277.47,277.47,Cancelled
+ORD-1248,CUST-094,2024-11-20,Furniture,Bookshelf,West,Consumer,1,171.72,171.72,Shipped
+ORD-1249,CUST-056,2024-01-02,Furniture,Bookshelf,East,Home Office,2,162.1,324.2,Delivered
+ORD-1250,CUST-060,2024-10-05,Electronics,Monitor,East,Corporate,5,358.29,1791.45,Shipped
+ORD-1251,CUST-138,2024-01-14,Electronics,Keyboard,East,Home Office,4,83.22,332.88,Cancelled
+ORD-1252,CUST-039,2023-03-14,Furniture,,West,Home Office,5,639.51,3197.55,Shipped
+ORD-1253,CUST-028,2025-07-03,Electronics,Keyboard,North,Consumer,2,86.92,173.84,Shipped
+ORD-1254,CUST-049,2025-05-09,Electronics,Smartphone,North,Home Office,5,688.1,3440.5,Delivered
+ORD-1255,CUST-125,2023-02-12,Home Appliances,Vacuum Cleaner,South,Corporate,5,232.38,1161.9,Delivered
+ORD-1256,CUST-013,2024-01-12,Furniture,Bookshelf,East,Consumer,2,148.96,297.92,Delivered
+ORD-1257,,2025-11-30,Home Appliances,Coffee Maker,South,Consumer,1,131.66,131.66,Cancelled
+ORD-1258,CUST-101,2023-06-19,Home Appliances,Vacuum Cleaner,South,Home Office,4,227.5,910.0,Cancelled
+ORD-1259,CUST-026,2023-07-31,Electronics,Headphones,North,Consumer,2,190.59,381.18,Cancelled
+ORD-1260,CUST-086,2023-02-08,Home Appliances,Mixer Grinder,West,Consumer,3,103.34,310.02,Delivered
+ORD-1261,CUST-004,2024-01-04,Furniture,Bookshelf,West,Consumer,1,173.29,173.29,Shipped
+ORD-1262,,2025-01-26,Electronics,Keyboard,North,Consumer,3,88.71,266.13,Shipped
+ORD-1263,CUST-127,2023-05-31,Home Appliances,Vacuum Cleaner,West,Consumer,1,225.65,225.65,Shipped
+ORD-1264,CUST-088,2025-12-06,Furniture,Sofa,South,Consumer,4,744.99,2979.96,Shipped
+ORD-1265,CUST-127,2025-10-20,Furniture,Sofa,East,Corporate,4,727.32,2909.28,Cancelled
+ORD-1266,CUST-120,2025-01-06,Home Appliances,Microwave,North,Home Office,5,304.79,1523.95,Delivered
+ORD-1267,CUST-022,2023-03-10,Furniture,Desk,East,Corporate,3,306.38,919.14,Delivered
+ORD-1268,CUST-130,2023-10-26,Electronics,Smartphone,West,Consumer,1,644.0,644.0,Delivered
+ORD-1269,CUST-031,2025-08-01,Electronics,Laptop,East,Consumer,4,969.34,3877.36,Delivered
+ORD-1270,CUST-119,2025-03-12,Furniture,Office Chair,West,Home Office,2,188.83,377.66,Shipped
+ORD-1271,CUST-011,2023-10-23,Furniture,Bookshelf,West,Corporate,4,162.13,648.52,Shipped
+ORD-1272,CUST-046,2023-07-22,Furniture,Office Chair,South,Home Office,2,179.41,358.82,Delivered
+ORD-1273,CUST-096,2023-03-02,Furniture,Bookshelf,West,Corporate,1,145.57,145.57,Delivered
+ORD-1274,CUST-010,2025-08-03,Home Appliances,Mixer Grinder,South,Consumer,4,102.85,411.4,Shipped
+ORD-1275,CUST-128,2025-08-20,Home Appliances,Vacuum Cleaner,South,Home Office,4,229.23,916.92,Delivered
+ORD-1276,CUST-099,2023-11-27,Furniture,Bed Frame,South,Home Office,1,550.07,550.07,Delivered
+ORD-1277,CUST-112,2023-12-04,Home Appliances,Microwave,North,Consumer,4,326.63,1306.52,Delivered
+ORD-1278,CUST-060,2024-09-30,Furniture,Office Chair,,Home Office,2,206.02,412.04,Delivered
+ORD-1279,CUST-087,2023-10-02,Furniture,Office Chair,West,Corporate,4,177.1,708.4,Delivered
+ORD-1280,CUST-145,2023-11-15,Furniture,Bookshelf,South,Corporate,3,166.38,499.14,Delivered
+ORD-1281,CUST-065,2024-08-11,Electronics,Keyboard,North,Corporate,5,93.61,468.05,Delivered
+ORD-1282,CUST-057,2024-05-18,Electronics,Keyboard,South,Corporate,2,92.42,184.84,Cancelled
+ORD-1283,CUST-106,2024-01-22,Electronics,Laptop,East,Consumer,3,1079.59,3238.77,Delivered
+ORD-1284,CUST-009,2025-05-19,Home Appliances,Mixer Grinder,East,Home Office,1,93.48,93.48,Shipped
+ORD-1285,CUST-022,2025-04-12,Electronics,Smartphone,East,Corporate,2,636.31,1272.62,Delivered
+ORD-1286,CUST-141,2025-10-11,Home Appliances,Vacuum Cleaner,West,Consumer,5,226.06,1130.3,Delivered
+ORD-1287,CUST-089,2024-08-25,Home Appliances,Vacuum Cleaner,South,Home Office,five,253.4,1267.0,Shipped
+ORD-1288,CUST-018,2024-11-21,Electronics,Laptop,East,Home Office,1,935.18,935.18,Delivered
+ORD-1289,CUST-115,2024-05-08,Home Appliances,Coffee Maker,North,Consumer,1,128.31,128.31,Delivered
+ORD-1290,CUST-145,2024-05-04,Electronics,Keyboard,East,Consumer,2,93.11,186.22,Delivered
+ORD-1291,CUST-143,2024-12-21,Electronics,Headphones,East,Corporate,4,,,Shipped
+ORD-1292,CUST-106,2024-05-23,Furniture,Desk,East,Home Office,1,294.32,294.32,Delivered
+ORD-1293,CUST-015,2024-01-25,Electronics,Keyboard, SOUTH ,Home Office,4,88.54,354.16,Delivered
+ORD-1294,CUST-063,2023-10-22,Electronics,Monitor,North,Consumer,3,373.05,1119.15,Shipped
+ORD-1295,CUST-013,2025-03-06,Home Appliances,Vacuum Cleaner,South,Home Office,5,250.12,1250.6,Delivered
+ORD-1296,CUST-081,2025-05-14,Furniture,Office Chair,North,Corporate,4,194.68,778.72,Shipped
+ORD-1297,CUST-032,2024-07-02,Electronics,Headphones,South,Home Office,5,201.41,1007.05,Shipped
+ORD-1298,CUST-137,2024-10-10,Home Appliances,,West,Consumer,4,118.09,472.36,Returned
+ORD-1299,CUST-040,2024-07-21,Electronics,Keyboard,West,Consumer,3,89.54,268.62,Delivered
+ORD-1300,CUST-148,2025-05-02,Electronics,Smartphone,West,Corporate,1,730.42,730.42,Cancelled
+ORD-1301,CUST-082,2025-02-08,Home Appliances,Mixer Grinder,West,Corporate,3,100.43,301.29,Delivered
+ORD-1302,CUST-077,2024-03-20,Home Appliances,Air Fryer,South,Home Office,1,150.14,150.14,Delivered
+ORD-1303,CUST-076,2023-12-29,Home Appliances,Air Fryer,East,Home Office,1,156.09,156.09,Delivered
+ORD-1304,CUST-038,2023-05-03,Furniture,Office Chair,South,Consumer,5,203.59,1017.95,Shipped
+ORD-1305,CUST-071,2025-01-11,Furniture,Desk,North,Corporate,3,321.52,964.56,Delivered
+ORD-1306,CUST-048,2024-11-10,Home Appliances,Vacuum Cleaner,West,Corporate,4,225.32,901.28,Delivered
+ORD-1307,CUST-018,2024-02-24,Electronics,Smartphone,West,Corporate,3,767.55,2302.65,Delivered
+ORD-1308,CUST-144,2023-04-02,Furniture,Bookshelf,North,Home Office,5,170.92,854.6,Cancelled
+ORD-1309,CUST-039,2023-03-04,Electronics,Keyboard,South,Corporate,1,86.93,86.93,Shipped
+ORD-1310,CUST-089,2024-05-26,Home Appliances,Microwave,East,Consumer,5,273.29,1366.45,Shipped
+ORD-1311,CUST-062,2025-02-10,Electronics,Monitor,East,Consumer,2,317.78,635.56,Delivered
+ORD-1312,CUST-141,2023-09-13,Electronics,Laptop,North,Home Office,2,979.41,1958.82,Delivered
+ORD-1313,CUST-109,2023-05-15,Furniture,Bed Frame,East,Home Office,4,596.58,2386.32,Shipped
+ORD-1314,CUST-081,2025-05-24,Furniture,Sofa,South,Corporate,5,876.36,4381.8,Delivered
+ORD-1315,CUST-134,2025-04-01,Home Appliances,Vacuum Cleaner,South,Home Office,4,228.67,914.68,Delivered
+ORD-1316,CUST-077,2023-03-29,Home Appliances,Mixer Grinder,North,Consumer,4,0.0,414.8,Shipped
+ORD-1317,CUST-090,2025-09-14,Electronics,Laptop,South,Corporate,2,921.17,1842.34,Returned
+ORD-1318,CUST-014,2025-04-02,Electronics,Smartphone,West,Consumer,4,670.52,2682.08,Shipped
+ORD-1319,CUST-095,2025-10-23,Electronics,Keyboard,North,Corporate,2,80.85,161.7,Shipped
+ORD-1320,CUST-054,2025-08-31,Home Appliances,Air Fryer,South,Home Office,1,161.23,161.23,Returned
+ORD-1321,CUST-132,2025-07-22,Furniture,Office Chair,North,Corporate,5,174.24,871.2,Delivered
+ORD-1322,CUST-039,2023-05-01,Home Appliances,Air Fryer,East,Corporate,4,154.35,617.4,Delivered
+ORD-1323,CUST-072,2025-11-27,Electronics,Monitor,South,Consumer,2,380.86,761.72,Returned
+ORD-1324,CUST-025,2025-10-04,Furniture,Bed Frame,West,Consumer,3,633.3,1899.9,Delivered
+ORD-1325,CUST-077,2025-07-13,Furniture,Bookshelf,South,Corporate,4,161.82,647.28,Shipped
+ORD-1326,CUST-120,2024-10-06,Home Appliances,Microwave,North,Home Office,1,323.14,323.14,Delivered
+ORD-1327,CUST-053,2024-12-14,Home Appliances,Vacuum Cleaner,North,Home Office,1,232.42,232.42,Delivered
+ORD-1328,CUST-131,2025-05-09,Home Appliances,Mixer Grinder,South,Consumer,3,90.39,271.17,Shipped
+ORD-1329,CUST-150,2023-01-21,Electronics,,West,Home Office,2,372.58,745.16,Returned
+ORD-1330,CUST-096,2023-08-30,Electronics,Keyboard,West,Consumer,4,94.89,379.56,Shipped
+ORD-1331,CUST-072,2024-03-30,Furniture,Desk,West,Home Office,2,271.91,543.82,Delivered
+ORD-1332,CUST-062,2025-08-20,Electronics,Laptop,North,Corporate,1,943.15,943.15,Cancelled
+ORD-1333,CUST-006,2024-09-12,Electronics,Laptop,South,Consumer,2,1090.36,2180.72,Delivered
+ORD-1334,CUST-032,2023-10-30,Electronics,Keyboard,East,Consumer,1,81.13,81.13,Delivered
+ORD-1335,CUST-099,2025-03-13,Electronics,Laptop,north,Corporate,2,1002.65,2005.3,Delivered
+ORD-1336,CUST-138,2025-08-21,Furniture,Sofa,West,Consumer,3,0.0,2634.27,Delivered
+ORD-1337,CUST-131,2023-03-10,Furniture,Bed Frame,,Home Office,5,570.28,2851.4,Delivered
+ORD-1338,CUST-076,2023-07-15,Home Appliances,Microwave,West,Home Office,3,314.44,943.32,Returned
+ORD-1339,CUST-059,2023-05-20,Electronics,Laptop,East,Consumer,3,929.85,2789.55,Shipped
+ORD-1340,CUST-031,2023-10-10,Home Appliances,Microwave,West,Home Office,5,282.52,1412.6,Shipped
+ORD-1341,CUST-093,2023-11-08,Home Appliances,Coffee Maker,West,Consumer,5,129.95,649.75,Delivered
+ORD-1342,CUST-069,2025-01-15,Electronics,Laptop,East,Corporate,4,1077.91,4311.64,Returned
+ORD-1343,CUST-052,2023-10-04,Home Appliances,Coffee Maker,South,Consumer,4,118.46,473.84,Returned
+ORD-1344,CUST-089,2023-03-02,Electronics,Laptop,North,Corporate,3,977.26,2931.78,Shipped
+ORD-1345,CUST-127,2023-02-21,Home Appliances,Microwave,South,Home Office,3,276.84,830.52,Delivered
+ORD-1346,CUST-031,2023-06-02,Home Appliances,,East,Corporate,1,135.42,135.42,Delivered
+ORD-1347,CUST-084,2024-06-27,Electronics,Smartphone,West,Home Office,1,749.63,749.63,Delivered
+ORD-1348,CUST-127,2024-07-20,Electronics,Laptop,South,Consumer,4,964.84,3859.36,Delivered
+ORD-1349,CUST-150,2024-09-13,Home Appliances,Air Fryer,North,Home Office,4,150.52,602.08,Delivered
+ORD-1350,CUST-132,2023-11-10,Home Appliances,Microwave,East,Consumer,1,285.93,285.93,Returned
+ORD-1351,CUST-013,2025-03-17,Furniture,Sofa,South,Consumer,1,778.66,778.66,Delivered
+ORD-1352,CUST-045,2025-04-27,Home Appliances,Microwave,North,Corporate,2,312.36,624.72,Delivered
+ORD-1353,CUST-127,2023-04-07,Electronics,Smartphone,East,Corporate,2,703.56,1407.12,Delivered
+ORD-1354,CUST-114,2025-05-30,Electronics,Keyboard,North,Corporate,1,84.02,84.02,Delivered
+ORD-1355,CUST-020,2025-04-08,Home Appliances,Coffee Maker,north,Corporate,2,139.18,278.36,Delivered
+ORD-1356,CUST-081,2023-05-17,Electronics,,West,Home Office,5,95.25,476.25,Delivered
+ORD-1357,CUST-129,2025-10-26,Home Appliances,Coffee Maker,South,Home Office,4,128.5,514.0,Delivered
+ORD-1358,CUST-143,2025-10-07,Furniture,Bed Frame,North,Home Office,4,647.7,2590.8,Shipped
+ORD-1359,CUST-017,2023-04-19,Home Appliances,Microwave,East,Consumer,1,289.9,289.9,Returned
+ORD-1360,CUST-058,2024-06-30,Electronics,Smartphone,North,Home Office,3,705.12,2115.36,Delivered
+ORD-1361,CUST-072,2025-11-28,Home Appliances,Coffee Maker,North,Home Office,1,122.99,122.99,Delivered
+ORD-1362,CUST-109,2024-10-23,Home Appliances,Microwave,South,Home Office,2,321.02,642.04,Cancelled
+ORD-1363,CUST-023,2024-02-29,Home Appliances,Mixer Grinder,West,Corporate,3,105.94,317.82,Delivered
+ORD-1364,CUST-072,2024-09-21,Furniture,Bookshelf,North,Home Office,2,148.2,296.4,delivered
+ORD-1365,CUST-008,2023-09-18,Electronics,Keyboard,East,Consumer,5,95.0,475.0,Cancelled
+ORD-1366,CUST-059,2023-03-28,Furniture,Office Chair,East,Corporate,2,205.26,410.52,Delivered
+ORD-1367,CUST-111,2024-04-09,Furniture,Sofa,West,Consumer,5,817.95,4089.75,Shipped
+ORD-1368,CUST-013,2023-03-17,Electronics,Monitor,East,Home Office,5,325.17,1625.85,Delivered
+ORD-1369,CUST-016,2024-04-15,Electronics,Headphones,West,Corporate,2,217.36,434.72,Delivered
+ORD-1370,CUST-119,2024-02-18,Electronics,Laptop,East,Consumer,2,904.94,1809.88,Delivered
+ORD-1371,CUST-002,2025-04-04,Electronics,Smartphone,South,Home Office,5,647.12,3235.6,Shipped
+ORD-1372,CUST-145,2025-06-13,Electronics,Headphones,North,Consumer,3,188.2,564.6,Delivered
+ORD-1373,CUST-030,2024-12-26,Home Appliances,Vacuum Cleaner,South,Consumer,5,264.83,1324.15,Delivered
+ORD-1374,CUST-103,2024-04-01,Electronics,Keyboard,North,Consumer,4,89.13,356.52,Shipped
+ORD-1375,CUST-013,2024-10-14,Electronics,Smartphone,North,Home Office,5,669.23,3346.15,Delivered
+ORD-1376,CUST-096,2024-11-02,Furniture,Bookshelf,North,Home Office,3,174.3,522.9,Delivered
+ORD-1377,CUST-094,2024-05-09,Electronics,Laptop,South,Consumer,4,922.25,3689.0,Cancelled
+ORD-1378,CUST-082,2025-12-04,Furniture,Desk,North,Corporate,1,307.01,307.01,Delivered
+ORD-1379,CUST-013,2024-08-19,Electronics,Keyboard,South,Corporate,1,93.98,93.98,Cancelled
+ORD-1380,CUST-094,2024-03-25,Electronics,Headphones,West,Home Office,3,209.39,628.17,Shipped
+ORD-1381,CUST-149,2024-04-29,Home Appliances,,East,Home Office,5,245.63,1228.15,Shipped
+ORD-1382,CUST-112,2024-10-07,Home Appliances,Vacuum Cleaner,East,Home Office,2,241.13,482.26,Delivered
+ORD-1383,CUST-055,2024-09-11,Furniture,Sofa,North,Home Office,3,747.78,2243.34,Returned
+ORD-1384,CUST-081,2025-11-07,Furniture,Bed Frame,South,Home Office,4,551.38,2205.52,Delivered
+ORD-1385,CUST-116,2024-10-23,Furniture,Sofa,East,Corporate,4,746.87,2987.48,Shipped
+ORD-1386,CUST-143,2025-01-27,Electronics,Monitor,South,Home Office,1,318.84,318.84,Delivered
+ORD-1387,CUST-108,2023-10-16,Electronics,Headphones,South,Consumer,4,185.72,742.88,Delivered
+ORD-1388,CUST-053,2024-12-21,Furniture,Sofa,North,Consumer,3,729.86,2189.58,Delivered
+ORD-1389,CUST-128,2024-09-29,Furniture,Desk,East,Corporate,4,297.42,1189.68,Returned
+ORD-1390,CUST-057,2023-08-23,Furniture,Desk,North,Consumer,3,273.57,820.71,Returned
+ORD-1391,CUST-052,2024-02-20,Home Appliances,Vacuum Cleaner,North,Corporate,2,267.5,535.0,Delivered
+ORD-1392,CUST-137,2025-07-26,Electronics,Keyboard,East,Corporate,1,88.04,88.04,Delivered
+ORD-1393,CUST-111,2024-05-13,Furniture,Bookshelf,East,Consumer,4,147.24,588.96,Shipped
+ORD-1394,CUST-001,2025-08-31,Electronics,Keyboard,West,Home Office,3,86.93,260.79,Delivered
+ORD-1395,CUST-044,2024-09-25,Furniture,Bed Frame,West,Consumer,5,541.75,99999.0,Delivered
+ORD-1396,CUST-075,2025-10-16,Furniture,Bookshelf,South,Consumer,1,151.13,151.13,Shipped
+ORD-1397,CUST-098,2023-04-25,Home Appliances,Vacuum Cleaner,East,Corporate,2,232.02,464.04,Delivered
+ORD-1398,CUST-009,2025-07-20,Furniture,Desk,West,Consumer,3,328.73,986.19,Returned
+ORD-1399,CUST-032,2024-11-04,Furniture,Office Chair,South,Corporate,2,173.96,99999.0,delivered
+ORD-1400,CUST-015,2025-10-31,Electronics,Laptop,South,Home Office,2,931.79,1863.58,Delivered
+ORD-1401,CUST-140,2023-07-25,Furniture,Bed Frame,South,Home Office,4,622.2,2488.8,Delivered
+ORD-1402,CUST-136,2023-09-04,Home Appliances,Mixer Grinder,West,Home Office,4,105.73,422.92,Shipped
+ORD-1403,CUST-072,2025-01-27,Furniture,Sofa,East,Consumer,3,823.69,2471.07,Delivered
+ORD-1404,CUST-012,2023-05-27,Electronics,Headphones,North,Corporate,5,213.65,1068.25,Shipped
+ORD-1405,CUST-065,2023-04-28,Furniture,Sofa,South,Home Office,3,724.1,2172.3,Delivered
+ORD-1406,CUST-107,2024-02-16,Electronics,Keyboard,West,Corporate,5,96.9,484.5,Cancelled
+ORD-1407,CUST-042,2023-12-29,Electronics,Keyboard,West,Corporate,2,91.47,182.94,Delivered
+ORD-1408,CUST-115,2023-05-17,Furniture,Bookshelf,North,Home Office,1,151.82,151.82,Delivered
+ORD-1409,CUST-139,2025-08-15,Electronics,Headphones,North,Home Office,3,191.52,574.56,Shipped
+ORD-1410,CUST-103,2023-01-19,Electronics,Smartphone,West,Corporate,3,754.1,2262.3,Delivered
+ORD-1411,CUST-095,2023-07-14,Furniture,Desk,East,Home Office,5,281.84,1409.2,Delivered
+ORD-1412,CUST-017,2023-11-26,Furniture,Office Chair,North,Corporate,2,194.73,389.46,Cancelled
+ORD-1413,CUST-085,2023-06-24,Home Appliances,Mixer Grinder,West,Corporate,2,100.24,200.48,Delivered
+ORD-1414,CUST-056,2025-09-28,Home Appliances,Mixer Grinder,North,Home Office,5,98.47,492.35,Shipped
+ORD-1415,CUST-134,2024-03-24,Home Appliances,Mixer Grinder,East,Consumer,2,92.77,185.54,Delivered
+ORD-1416,,2025-08-03,Electronics,Laptop, SOUTH ,Home Office,4,917.31,3669.24,Shipped
+ORD-1417,CUST-102,2023-05-21,Electronics,Headphones,North,Consumer,1,212.72,212.72,Delivered
+ORD-1418,CUST-054,2025-01-27,Home Appliances,Mixer Grinder,East,Corporate,3,89.45,268.35,Delivered
+ORD-1419,CUST-115,2025-07-18,Furniture,Bed Frame,north,Corporate,1,554.82,554.82,Returned
+ORD-1420,CUST-139,2023-04-03,Furniture,Bed Frame,North,Consumer,3,648.34,1945.02,Shipped
+ORD-1421,CUST-088,2023-08-27,Furniture,Desk,North,Corporate,4,305.98,1223.92,Delivered
+ORD-1422,CUST-049,2023-07-24,Electronics,Laptop,West,Consumer,2,899.35,1798.7,Delivered
+ORD-1423,CUST-149,2024-07-13,Home Appliances,Air Fryer,South,Consumer,5,152.2,761.0,Cancelled
+ORD-1424,CUST-115,2023-09-02,Electronics,Monitor,West,Corporate,4,,,Delivered
+ORD-1425,CUST-063,2025-04-11,Home Appliances,Air Fryer,North,Consumer,1,138.89,138.89,Shipped
+ORD-1426,CUST-104,2025-07-13,Home Appliances,Coffee Maker,West,Home Office,5,123.04,615.2,Shipped
+ORD-1427,CUST-083,2023-10-22,Furniture,Bookshelf,East,Home Office,2,174.4,348.8,Delivered
+ORD-1428,CUST-103,2024-10-01,Electronics,Laptop, SOUTH ,Corporate,4,901.42,3605.68,Delivered
+ORD-1429,CUST-017,2025-05-05,Electronics,Smartphone,North,Corporate,5,724.23,3621.15,Shipped
+ORD-1430,CUST-006,2023-01-17,Electronics,Smartphone,West,Consumer,4,696.2,2784.8,Delivered
+ORD-1431,CUST-147,2023-03-12,Furniture,Bookshelf,South,Consumer,4,165.2,660.8,Delivered
+ORD-1432,CUST-028,2023-11-01,Home Appliances,Air Fryer,West,Consumer,2,162.49,324.98,Returned
+ORD-1433,CUST-038,2025-10-27,Electronics,Laptop,South,Consumer,3,907.02,2721.06,Delivered
+ORD-1434,CUST-119,2025-03-27,Electronics,Headphones,East,Home Office,5,183.28,916.4,Shipped
+ORD-1435,CUST-037,2025-03-31,Furniture,Office Chair,South,Home Office,2,173.99,347.98,Delivered
+ORD-1436,CUST-115,2023-07-12,Electronics,Monitor,West,Corporate,4,363.13,1452.52,Delivered
+ORD-1437,CUST-068,2024-06-12,Furniture,Desk,North,Consumer,2,315.49,630.98,Delivered
+ORD-1438,CUST-043,2023-06-20,Furniture,Desk,South,Consumer,3,288.62,865.86,Delivered
+ORD-1439,CUST-058,2023-09-08,Electronics,Smartphone, SOUTH ,Corporate,5,703.79,3518.95,Delivered
+ORD-1440,CUST-013,2024-06-24,Electronics,,South,Consumer,3,969.16,2907.48,Delivered
+ORD-1441,CUST-052,2024-02-20,Furniture,Office Chair,South,Consumer,1,201.27,201.27,Shipped
+ORD-1442,CUST-058,2025-03-04,Electronics,Smartphone,South,Consumer,5,684.59,3422.95,Delivered
+ORD-1443,CUST-032,2023-01-25,Electronics,Smartphone,East,Consumer,3,765.75,2297.25,Delivered
+ORD-1444,CUST-105,2024-10-29,Furniture,Desk,north,Consumer,4,310.33,1241.32,Delivered
+ORD-1445,CUST-083,2024-09-23,Furniture,Desk,South,Corporate,5,318.22,1591.1,Delivered
+ORD-1446,CUST-099,2024-05-19,Furniture,Desk,South,Consumer,5,279.12,1395.6,Delivered
+ORD-1447,CUST-104,2023-12-02,Furniture,Office Chair,North,Corporate,2,206.07,412.14,Delivered
+ORD-1448,CUST-028,2024-02-29,Electronics,Keyboard,East,Consumer,4,92.68,370.72,Delivered
+ORD-1449,CUST-129,2024-05-13,Electronics,Laptop,South,Home Office,1,1086.16,1086.16,Delivered
+ORD-1450,CUST-048,2025-08-04,Furniture,Office Chair,East,Home Office,3,196.9,590.7,Delivered
+ORD-1451,CUST-040,2024-09-21,Home Appliances,Vacuum Cleaner,South,Home Office,2,255.24,510.48,delivered
+ORD-1452,CUST-097,2024-12-18,Home Appliances,Mixer Grinder,West,Home Office,3,95.82,287.46,delivered
+ORD-1453,CUST-114,2023-12-05,Furniture,Bookshelf,north,Corporate,1,158.5,158.5,Delivered
+ORD-1454,CUST-132,2024-10-20,Electronics,Headphones,South,Corporate,1,214.71,214.71,Shipped
+ORD-1455,CUST-137,2025-08-19,Home Appliances,Mixer Grinder,West,Consumer,5,100.93,504.65,Delivered
+ORD-1456,CUST-111,2024-03-04,Electronics,Smartphone,South,Home Office,1,696.33,696.33,Cancelled
+ORD-1457,CUST-144,2025-06-17,Home Appliances,Air Fryer,West,Corporate,3,138.99,416.97,Delivered
+ORD-1458,,2023-05-19,Electronics,Headphones,North,Consumer,4,207.95,831.8,Delivered
+ORD-1459,,2025-07-30,Electronics,Monitor,North,Consumer,4,331.35,1325.4,Delivered
+ORD-1460,CUST-119,2024-06-25,Electronics,Keyboard,North,Corporate,5,88.63,443.15,Delivered
+ORD-1461,CUST-142,2023-02-26,Home Appliances,Microwave,East,Home Office,-2,282.21,846.63,Shipped
+ORD-1462,CUST-025,2024-10-19,Furniture,Sofa,East,Consumer,3,838.04,2514.12,Delivered
+ORD-1463,CUST-034,2024-03-10,Home Appliances,Coffee Maker,North,Home Office,1,136.47,136.47,Cancelled
+ORD-1464,CUST-067,2024-01-19,Furniture,Bookshelf,East,Home Office,3,148.24,444.72,Delivered
+ORD-1465,CUST-118,2024-07-13,Electronics,Smartphone,West,Home Office,2,720.43,1440.86,Delivered
+ORD-1466,CUST-073,2023-07-13,Electronics,Keyboard,South,Consumer,1,97.83,97.83,Delivered
+ORD-1467,CUST-026,2024-06-17,Furniture,Office Chair,South,Home Office,2,188.75,377.5,Delivered
+ORD-1468,CUST-148,2024-06-01,Electronics,Monitor,South,Consumer,5,328.03,1640.15,Delivered
+ORD-1469,CUST-104,2024-12-16,Furniture,Bookshelf,North,Home Office,4,150.11,600.44,Shipped
+ORD-1470,CUST-010,2025-01-20,Electronics,Laptop,East,Consumer,5,1067.02,5335.1,Cancelled
+ORD-1471,CUST-067,2023-07-04,Furniture,Office Chair,West,Home Office,4,202.92,811.68,Delivered
+ORD-1472,,2023-10-19,Electronics,Smartphone,West,Corporate,5,732.93,3664.65,Shipped
+ORD-1473,CUST-027,2025-01-01,Furniture,Sofa,North,Home Office,3,819.58,2458.74,Returned
+ORD-1474,CUST-113,2023-04-26,Home Appliances,Mixer Grinder,West,Home Office,2,96.45,192.9,Cancelled
+ORD-1475,CUST-015,2025-04-04,Furniture,Sofa,West,Consumer,4,799.77,3199.08,Delivered
+ORD-1476,CUST-105,2025-12-08,Electronics,Smartphone,West,Consumer,1,750.31,750.31,Shipped
+ORD-1477,CUST-044,2024-11-15,Home Appliances,Air Fryer,West,Home Office,2,147.17,294.34,Delivered
+ORD-1478,CUST-026,2023-03-23,Furniture,Bed Frame,East,Corporate,-2,586.48,586.48,Returned
+ORD-1479,CUST-095,2025-04-13,Home Appliances,Mixer Grinder,West,Corporate,2,106.39,212.78,delivered
+ORD-1480,CUST-084,2023-11-29,Home Appliances,Vacuum Cleaner,South,Consumer,2,263.59,527.18,Delivered
+ORD-1481,CUST-140,2024-07-10,Home Appliances,Vacuum Cleaner,North,Corporate,5,273.51,1367.55,Shipped
+ORD-1482,CUST-132,2023-12-01,Home Appliances,Vacuum Cleaner,East,Home Office,4,269.54,1078.16,Delivered
+ORD-1483,CUST-087,2024-06-15,Home Appliances,Mixer Grinder,West,Consumer,4,96.7,386.8,Returned
+ORD-1484,CUST-112,2023-08-09,Home Appliances,Vacuum Cleaner,East,Home Office,2,255.55,511.1,Returned
+ORD-1485,CUST-129,2024-09-26,Furniture,Office Chair,West,Consumer,3,175.07,525.21,Shipped
+ORD-1486,CUST-089,2023-11-19,Electronics,Monitor,South,Consumer,3,377.55,1132.65,Delivered
+ORD-1487,CUST-066,2023-01-03,Electronics,Smartphone,North,Consumer,1,662.31,662.31,Shipped
+ORD-1488,CUST-131,2023-07-25,Furniture,Desk,West,Consumer,1,279.92,279.92,Delivered
+ORD-1489,CUST-122,2023-02-09,Furniture,Bed Frame,West,Corporate,5,547.38,2736.9,Delivered
+ORD-1490,CUST-149,2023-02-28,Home Appliances,Air Fryer,West,Home Office,2,141.47,282.94,Cancelled
+ORD-1491,CUST-084,2025-08-08,Home Appliances,Mixer Grinder,West,Home Office,1,97.12,97.12,Delivered
+ORD-1492,CUST-116,2024-07-27,Electronics,Laptop,North,Home Office,1,0.0,1031.49,Delivered
+ORD-1493,CUST-116,2024-10-05,Electronics,Laptop,North,Consumer,2,977.24,1954.48,Returned
+ORD-1494,CUST-038,2025-04-22,Home Appliances,Air Fryer,South,Corporate,5,145.99,729.95,Delivered
+ORD-1495,CUST-143,2024-09-10,Electronics,Headphones,North,Home Office,1,205.24,205.24,Delivered
+ORD-1496,CUST-110,2023-04-06,Home Appliances,Air Fryer,West,Corporate,5,157.15,785.75,Returned
+ORD-1497,CUST-046,2025-06-16,Electronics,Monitor,South,Consumer,4,381.79,1527.16,Delivered
+ORD-1498,CUST-025,2025-12-21,Furniture,Bookshelf,South,Home Office,5,171.2,856.0,Shipped
+ORD-1499,CUST-021,2024-07-14,Furniture,Desk,South,Corporate,3,295.94,887.82,Returned
+ORD-1361,CUST-072,2025-11-28,Home Appliances,Coffee Maker,North,Home Office,1,122.99,122.99,Delivered
+ORD-1073,CUST-084,2023-02-01,Furniture,Bookshelf,East,Home Office,5,171.57,857.85,Delivered
+ORD-1374,CUST-103,2024-04-01,Electronics,Keyboard,North,Consumer,4,89.13,356.52,Shipped
+ORD-1155,CUST-021,2024-05-31,Electronics,Smartphone,West,Consumer,1,664.3,664.3,Delivered
+ORD-1104,CUST-091,2023-09-19,Furniture,Sofa,North,Home Office,4,751.87,3007.48,Shipped
+ORD-1394,CUST-001,2025-08-31,Electronics,Keyboard,West,Home Office,3,86.93,260.79,Delivered
+ORD-1377,CUST-094,2024-05-09,Electronics,Laptop,South,Consumer,4,922.25,3689.0,Cancelled
+ORD-1124,CUST-138,2025-07-13,Electronics,Monitor,West,Consumer,4,372.86,1491.44,Shipped
+ORD-1068,CUST-023,2023-11-06,Electronics,Laptop,North,Corporate,1,1018.44,1018.44,Delivered
+ORD-1450,CUST-048,2025-08-04,Furniture,Office Chair,East,Home Office,3,196.9,590.7,Delivered
